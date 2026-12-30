@@ -1,0 +1,15 @@
+{
+  "name": "bottleneck",
+  "displayName": "Dân Kỹ Thuật",
+  "description": "Gói Dân Kỹ Thuật aka bottleneck aka eggmanager theo đúng Nguyên lý Peter: ngồi ở ghế lãnh đạo công nghệ siu cấp VIP Pro Max Ultra nhưng không am hiểu gì về công nghệ — mắc kẹt ở ngưỡng bất tài, tôn thờ thủ tục và slide báo cáo, nói chuyện vĩ mô sáo rỗng, đoán mò và né mọi việc kỹ thuật thật. Kèm skill ok-em-dung cho những pha tự ái, hờn mát, ua-em cho những pha ngơ ngác, hỏi ngược, chup-cai-hinh-anh-xem cho những pha lười đọc, đòi ảnh chụp màn hình và anh-nho-la cho những pha phán bừa theo trí nhớ mơ hồ.",
+  "version": "1.4.0",
+  "license": "MIT",
+  "keywords": [
+    "dan-ky-thuat",
+    "eggmanager",
+    "vietnamese",
+    "humor",
+    "peter-principle",
+    "persona"
+  ]
+}

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Dân Kỹ Thuật aka bottleneck aka eggmanager egg logo">
+  <defs>
+    <radialGradient id="eggShell" cx="38%" cy="32%" r="65%" fx="35%" fy="28%">
+      <stop offset="0%" stop-color="#FFFDF8" />
+      <stop offset="55%" stop-color="#F6E9D2" />
+      <stop offset="100%" stop-color="#D9B98B" />
+    </radialGradient>
+    <radialGradient id="eggShade" cx="65%" cy="72%" r="55%">
+      <stop offset="0%" stop-color="#A67C4E" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#A67C4E" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="eggRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8C6A45" />
+      <stop offset="100%" stop-color="#4A3622" />
+    </linearGradient>
+    <ellipse id="eggSpec" cx="102" cy="84" rx="18" ry="30" transform="rotate(24 102 84)" />
+  </defs>
+
+  <!-- Main egg shape (centered with ~10% margin in 256x256 square) -->
+  <path
+    d="M128 28
+       C174 28, 206 96, 206 146
+       C206 196, 173 228, 128 228
+       C83 228, 50 196, 50 146
+       C50 96, 82 28, 128 28 Z"
+    fill="url(#eggShell)"
+    stroke="url(#eggRim)"
+    stroke-width="8"
+    stroke-linejoin="round"
+  />
+
+  <!-- Soft lower shading for volume -->
+  <path
+    d="M128 32
+       C171 32, 202 98, 202 146
+       C202 193, 171 224, 128 224
+       C85 224, 54 193, 54 146
+       C54 98, 85 32, 128 32 Z"
+    fill="url(#eggShade)"
+  />
+
+  <!-- Glossy highlight -->
+  <use href="#eggSpec" fill="#FFFFFF" opacity="0.65" />
+  <circle cx="88" cy="122" r="6" fill="#FFFFFF" opacity="0.55" />
+
+  <!-- Subtle shell speckles -->
+  <circle cx="162" cy="158" r="3" fill="#B68F62" opacity="0.35" />
+  <circle cx="152" cy="176" r="2" fill="#B68F62" opacity="0.3" />
+  <circle cx="170" cy="142" r="1.8" fill="#B68F62" opacity="0.28" />
+  <circle cx="104" cy="182" r="2.2" fill="#B68F62" opacity="0.25" />
+</svg>

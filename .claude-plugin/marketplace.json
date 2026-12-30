@@ -1,0 +1,14 @@
+{
+  "name": "bottleneck",
+  "description": "Marketplace cho plugin Dân Kỹ Thuật aka bottleneck aka eggmanager theo đúng Nguyên lý Peter, kèm skill ok-em-dung, ua-em, chup-cai-hinh-anh-xem và anh-nho-la.",
+  "owner": {
+    "name": "bottleneck"
+  },
+  "plugins": [
+    {
+      "name": "bottleneck",
+      "source": "./",
+      "description": "Gói Dân Kỹ Thuật aka bottleneck aka eggmanager theo đúng Nguyên lý Peter kèm skill ok-em-dung, ua-em, chup-cai-hinh-anh-xem và anh-nho-la."
+    }
+  ]
+}
